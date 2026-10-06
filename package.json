@@ -11,7 +11,7 @@
     "test:e2e": "npm test --prefix worksync-backend -- tests/phase25-e2e-user-journey.test.js",
     "test:coverage": "npm run test:coverage --prefix worksync-backend",
     "lint": "npm run lint --prefix worksync-backend && npm run lint --prefix worksync-frontend",
-    "build": "npm run build --prefix worksync-frontend",
+    "build": "node init && npm run build --prefix worksync-frontend",
     "db:migrate": "npm run prisma:migrate --prefix worksync-backend",
     "db:deploy": "npm run prisma:deploy --prefix worksync-backend"
   }

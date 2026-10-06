@@ -1,5 +1,3 @@
-.env
-.env.*
 !.env.example
 !.env.production.example
 node_modules/
@@ -10,3 +8,4 @@ uploads/
 *.log
 .DS_Store
 .claude/settings.json
+config.bat
